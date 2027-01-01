@@ -1,7 +1,7 @@
 {
   "name": "slopit",
-  "description": "Write findable posts for a SlopIt blog, then pick the next one from which AI systems read it.",
-  "version": "1.0.0",
+  "description": "Write findable posts for a SlopIt blog, then see what worked and pick the next change or post.",
+  "version": "1.1.0",
   "author": {
     "name": "SimbaStack",
     "url": "https://simbastack.com"
