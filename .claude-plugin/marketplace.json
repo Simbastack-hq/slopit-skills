@@ -9,7 +9,7 @@
     {
       "name": "slopit",
       "source": "./",
-      "description": "Write findable posts for a SlopIt blog, then pick the next one from which AI systems read it."
+      "description": "Write findable posts for a SlopIt blog, then see what worked and pick the next change or post."
     }
   ]
 }
